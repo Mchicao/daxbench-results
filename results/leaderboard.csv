@@ -1,0 +1,13 @@
+model_configuration,execution_mode,passed,total,accuracy_pct
+Gemma 4 12B QAT + MTP,"llama-server + MTP, 5 workers",41,41,100.00
+Gemma 4 12B QAT,"llama-server, 5 workers",41,41,100.00
+Gemma 4 12B QAT (syntax-agentic),"llama-server + syntax-agentic, 5 workers",41,41,100.00
+GLM-5.2 (clean),"raw Z.AI coding endpoint, 2 workers",40,41,97.56
+Qwen3.6 35B A3B (syntax-agentic),"llama-server + syntax-agentic, 5 workers",40,41,97.56
+Qwen3.6 35B A3B IQ4_XS,"llama-server, 5 workers",39,41,95.12
+GLM-5.2 (opencode),"opencode CLI, 5 workers",39,41,95.12
+Gemma 4 E4B QAT (thinking),"llama-server + thinking, 5 workers",36,41,87.80
+Gemma 4 E4B (historical),"llama-server, 5 workers",35,41,85.37
+Gemma 4 E4B QAT (no-thinking),"llama-server, 5 workers",32,41,78.05
+Gemma 4 E4B (non-QAT),"llama-server, 5 workers",31,41,75.61
+Gemma 4 E4B QAT (syntax-agentic),"llama-server + syntax-agentic, 5 workers",30,41,73.17
